@@ -1,0 +1,14 @@
+{
+  "name": "stock-ticker",
+  "description": "A simple stock ticker app that fetches stock data from a fake API and displays it in real-time.",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
